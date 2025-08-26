@@ -1,0 +1,359 @@
+<!DOCTYPE html> <!-- Declares HTML5 document type -->
+<html lang="en"> <!-- Root element of the HTML document with language attribute -->
+
+<head> <!-- Head section contains meta information about the page -->
+    
+    <title>Naval Website - HTML Example</title> <!-- Title shown in browser tab -->
+    <style>
+        /* ===== Global Styles ===== */
+        body {
+            font-family: Arial, sans-serif; /* Sets the font for the whole page */
+            margin: 0; /* Removes default margin */
+            padding: 0; /* Removes default padding */
+            background: linear-gradient(white, lightblue); /* Background gradient */
+            color: #222; /* Default text color */
+        }
+
+        /* ===== Headings ===== */
+        h1 {
+            text-align: center; /* Centers heading */
+            color: navy; /* Sets heading color */
+            text-shadow: 2px 2px 4px gray; /* Adds shadow to text */
+        }
+        h2, h3, h4, h5, h6 {
+            margin-left: 15px; /* Adds spacing on left */
+            color: darkslategray;
+        }
+
+        /* ===== Paragraphs ===== */
+        p {
+            margin: 15px;
+            line-height: 1.6; /* Improves readability */
+        }
+
+        .satyam{
+            margin: 15px;
+            line-height: 2.8; /* Improves readability */
+        }
+
+        mark {
+            background-color: yellow; /* Highlight effect */
+            color: red; /* Highlighted text color */
+        }
+
+        /* ===== Blockquote and Quote ===== */
+        blockquote {
+            border-left: 5px solid navy; /* Vertical line on left */
+            padding: 10px;
+            margin: 15px;
+            background: #f0f8ff; /* Light background */
+            font-style: italic;
+        }
+        q {
+            color: darkred;
+        }
+
+        /* ===== Lists ===== */
+        ul {
+            list-style-type: square; /* Square bullets */
+            padding-left: 40px;
+        }
+        ol {
+            list-style-type: upper-roman; /* Roman numbering */
+            padding-left: 40px;
+        }
+        dl {
+            background: #eef;
+            padding: 10px;
+            margin: 15px;
+        }
+        dt {
+            font-weight: bold;
+            color: navy;
+        }
+        dd {
+            margin-bottom: 10px;
+        }
+
+        /* ===== Table ===== */
+        table {
+            width: 80%;
+            margin: 15px auto; /* Centers the table */
+            border-collapse: collapse; /* Removes extra spacing */
+        }
+        th, td {
+            padding: 10px;
+            text-align: center;
+            border: 1px solid black;
+        }
+        th {
+            background: navy;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background: #f9f9f9; /* Alternate row color */
+        }
+        tr:hover {
+            background: #d0e7ff; /* Highlight row on hover */
+        }
+
+        /* ===== Image and Figure ===== */
+        figure {
+            text-align: center;
+        }
+        img {
+            border: 3px solid navy;
+            border-radius: 8px; /* Rounded corners */
+        }
+        figcaption {
+            font-style: italic;
+            margin-top: 5px;
+        }
+
+        /* ===== Media ===== */
+        audio, video {
+            display: block;
+            margin: 10px auto;
+        }
+
+        /* ===== Progress and Meter ===== */
+        progress, meter {
+            width: 200px;
+            height: 20px;
+        }
+
+        /* ===== Form Styling ===== */
+        form {
+            background: #f8f8f8;
+            padding: 15px;
+            margin: 20px;
+            border: 2px solid navy;
+            border-radius: 10px;
+        }
+        fieldset {
+            margin-bottom: 15px;
+            border: 1px solid #555;
+            padding: 10px;
+        }
+        legend {
+            font-weight: bold;
+            color: navy;
+        }
+        input, select, textarea {
+            margin: 5px 0;
+            padding: 5px;
+            width: 95%;
+        }
+        input[type="submit"], input[type="reset"] {
+            width: auto;
+            background: navy;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover, input[type="reset"]:hover {
+            background: darkorange; /* Changes color on hover */
+        }
+
+        /* ===== Details & Summary ===== */
+        details {
+            margin: 15px;
+            background: #eef;
+            padding: 10px;
+            border-left: 5px solid navy;
+        }
+        summary {
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* ===== Iframe ===== */
+        iframe {
+            display: block;
+            margin: 20px auto;
+            border: 2px solid navy;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            text-align: center;
+            background: navy;
+            color: white;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+    </style>
+</head>
+
+<body> <!-- Main content of the web page -->
+
+    <!-- Headings from h1 to h6 -->
+    <h1>Welcome to the Naval Fleet</h1> <!-- Main heading -->
+    <h2>About Us</h2> <!-- Second level heading -->
+    <h3>Our Mission</h3> <!-- Third level heading -->
+    <h4>Security and Safety</h4> <!-- Fourth level heading -->
+    <h5>Training Programs</h5> <!-- Fifth level heading -->
+    <h6>Contact Information</h6> <!-- Sixth level heading -->
+
+    <!-- Paragraph and text formatting -->
+    <p>This is a <b>naval fleet</b> website for learning HTML. <!-- <b> makes text bold -->
+        We use <strong>bold</strong>, <!-- <strong> means important text -->
+        <i>italic</i>, <!-- <i> for italic text -->
+        <em>emphasized</em>, <!-- <em> for emphasis -->
+        <u>underlined</u>, <!-- <u> for underline -->
+        and <mark>highlighted</mark> text. <!-- <mark> for highlight -->
+    </p>
+
+    <!-- Subscript and Superscript -->
+    <p class="satyam">Water formula is H<sub>2</sub>O <!-- <sub> for subscript -->
+        and sea level pressure is 1.013 × 10<sup>5</sup> Pa. <!-- <sup> for superscript -->
+    </p>
+
+    <!-- Abbreviation and Definition -->
+    <p><abbr title="Search and Rescue">SAR</abbr> operations are important for safety at sea. <!-- <abbr> for abbreviations -->
+    </p>
+    <p><dfn>Destroyer</dfn> – A fast, maneuverable warship. <!-- <dfn> for defining a term -->
+    </p>
+
+    <!-- Quotes -->
+    <blockquote cite="https://www.example.com"> <!-- <blockquote> for block quotes -->
+        "A strong navy ensures peaceful seas."
+    </blockquote>
+    <q>Small inline quote.</q> <!-- <q> for inline quotes -->
+
+    <!-- Address -->
+    <address>
+        Naval Dockyard, Ocean Road, Port City<br> <!-- <br> for line break -->
+        Email: info@naval.example
+    </address>
+
+    <!-- Lists -->
+    <h2>Our Fleet</h2>
+    <ul> <!-- Unordered list -->
+        <li>Aircraft Carrier</li> <!-- List item -->
+        <li>Destroyer</li>
+        <li>Frigate</li>
+    </ul>
+
+    <ol> <!-- Ordered list -->
+        <li>INS Trident</li>
+        <li>INS Valiant</li>
+        <li>INS Shivalik</li>
+    </ol>
+
+    <dl> <!-- Description list -->
+        <dt>Frigate</dt> <!-- Term -->
+        <dd>Lightweight warship for escort duties.</dd> <!-- Definition -->
+        <dt>Submarine</dt>
+        <dd>Underwater naval vessel.</dd>
+    </dl>
+
+    <!-- Table -->
+    <h2>Ship Schedule</h2>
+    <table border="1"> <!-- Table start -->
+        <thead> <!-- Table header -->
+            <tr> <!-- Table row -->
+                <th>Ship</th> <!-- Header cell -->
+                <th>Arrival</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody> <!-- Table body -->
+            <tr>
+                <td>INS Trident</td> <!-- Data cell -->
+                <td>15 Aug</td>
+                <td>On Time</td>
+            </tr>
+            <tr>
+                <td>INS Shivalik</td>
+                <td>18 Aug</td>
+                <td>Docked</td>
+            </tr>
+        </tbody>
+        <tfoot> <!-- Table footer -->
+            <tr>
+                <td colspan="3">All times are local.</td> <!-- colspan merges columns -->
+            </tr>
+        </tfoot>
+    </table>
+
+    <!-- Image and Figure -->
+    <h2>Flagship</h2>
+    <figure> <!-- Groups image with caption -->
+        <img src="ship.jpg" alt="Naval Ship" width="300"> <!-- <img> for images -->
+        <figcaption>INS Trident - Flagship of the fleet.</figcaption> <!-- Caption for image -->
+    </figure>
+
+    <!-- Audio and Video -->
+    <h2>Media</h2>
+    <audio controls> <!-- <audio> for sound -->
+        <source src="horn.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+    <video controls width="300"> <!-- <video> for video -->
+        <source src="naval.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <!-- Progress and Meter -->
+    <h2>Readiness</h2>
+    <p>Maintenance: <progress value="70" max="100"></progress> <!-- <progress> for task progress -->
+    </p>
+    <p>Fuel Level: <meter value="80" min="0" max="100" optimum="90"></meter> <!-- <meter> for measurement -->
+    </p>
+
+    <!-- Form -->
+    <h2>Join the Navy</h2>
+    <form action="#" method="post"> <!-- <form> for user input -->
+        <fieldset> <!-- Groups related inputs -->
+            <legend>Personal Info</legend> <!-- Fieldset title -->
+            <label>Name: <input type="text" name="name"></label><br> <!-- Text input -->
+            <label>Email: <input type="email" name="email"></label><br> <!-- Email input -->
+            <label>Age: <input type="number" name="age"></label><br> <!-- Number input -->
+            <label>Birthday: <input type="date" name="birthday"></label><br> <!-- Date input -->
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferences</legend>
+            <label>Department:
+                <select name="department"> <!-- Drop-down list -->
+                    <option>Navigation</option> <!-- Option -->
+                    <option>Engineering</option>
+                    <option>Medical</option>
+                </select>
+            </label><br>
+            <label><input type="checkbox" name="agree"> I agree to the terms</label><br> <!-- Checkbox -->
+            <label><input type="radio" name="meal" value="veg"> Veg</label> <!-- Radio button -->
+            <label><input type="radio" name="meal" value="nonveg"> Non-Veg</label><br>
+            <label>Comments:<br>
+                <textarea name="comments" rows="3" cols="30"></textarea> <!-- Multi-line text -->
+            </label>
+        </fieldset>
+
+        <input type="submit" value="Submit"> <!-- Submit button -->
+        <input type="reset" value="Reset"> <!-- Reset button -->
+    </form>
+
+    <!-- Details and Summary -->
+    <details> <!-- Expandable content -->
+        <summary>More About the Navy</summary> <!-- Clickable summary -->
+        <p>The navy plays a crucial role in national defense and trade protection.</p>
+    </details>
+
+    <!-- Embedded Content -->
+    <iframe src="https://www.example.com" title="Example Site" width="300" height="200"></iframe> <!-- Inline frame -->
+
+    <!-- Horizontal Line -->
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Naval Fleet</p> <!-- &copy; is copyright symbol -->
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background:#f4f6f9;
+            color:#333;
+        }
+        header{
+            background:#1b2631;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+        nav{
+            background:#2e4053;
+            display:flex;
+            justify-content:center;
+            padding:10px;
+        }
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+        nav a:hover{color:#f1c40f;}
+
+        .hero{
+            background:url("https://via.placeholder.com/1200x350/1b2631/ffffff?text=Defence+Forces+of+India")
+            center/cover no-repeat;
+            text-align:center;
+            padding:70px;
+            color:black;
+        }
+        .hero h1{font-size:48px;}
+        .hero button{
+            padding:10px;
+            background:#f39c12;
+            border:none;
+            color:white;
+            border-radius:6px;
+            cursor:pointer;
+        }
+        .hero button:hover{background:#e67e22;}
+
+        .facilities{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:15px;
+            margin:20px;
+        }
+        .card{
+            background:#d5dbdb;
+            padding:15px;
+            border-radius:10px;
+            text-align:center;
+        }
+        .card:hover{transform:scale(1.05);}
+
+        .lists{
+            display:flex;
+            justify-content:space-evenly;
+            margin:30px 0;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:20px;
+        }
+        th,td{
+            padding:10px;
+            text-align:center;
+        }
+        th{background:#1b2631;color:white;}
+
+        form{
+            background:white;
+            padding:20px;
+            margin-top:20px;
+            border-radius:10px;
+        }
+        form label{
+            display:block;
+            margin:10px 0 5px;
+        }
+        form input,form select,form textarea{
+            width:100%;
+            padding:10px;
+            margin-bottom:10px;
+            border-radius:5px;
+            border:1px solid #aaa;
+        }
+        form button{
+            background:#117a65;
+            color:white;
+            padding:10px;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+            width:100%;
+        }
+        form button:hover{background:#0e6655;}
+
+        aside{
+            background:#aed6f1;
+            padding:15px;
+            margin-top:30px;
+            border-left:4px solid #2980b9;
+        }

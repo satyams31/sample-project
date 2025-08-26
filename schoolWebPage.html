@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+        <title>School Management Wesite</title>
+        <style>
+               
+               /*These styles apply to the enti re page*/
+            
+               
+               :root{
+                --url1:url("https://www.youtube.com/embed/UHcltxSZ37Y?si=U7AWNpAAaHZJ-R2-")
+               --url2:"https://www.youtube.com/embed/UHcltxSZ37Y?si=U7AWNpAAaHZJ-R2-"
+            }
+               body{
+                margin:0; /*Removes default margin*/
+                font-family: Arial, sans-serif; /*Changes default font*/
+                background: #f4f6f9; /*Sets backgroung color*/
+                color:#333; /*Default text color*/
+                }
+            header{
+                background:#2c3e50 ;
+                color: white;
+                padding: 20px;  /*Space inside the header*/ 
+                text-align: center; /*Centres the text*/
+            }
+
+            nav{
+                background: #34495e;
+                display:flex;  /*Flexbox used for horizontal layout*/
+                justify-content:center; /*Centres item horizontally*/
+                padding: 10px;
+            }
+            nav a{
+                color:white;
+                text-decoration: none; /*Remove underline*/
+                margin:0 15px;  /*space out links*/
+                font-weight: bold; /*bold text*/
+            
+            }
+            nav a:hover{
+             color:#f39c12 /*hover effect changes link color*/
+            }
+            .hero{   /* .hero is used to reference hero class*/
+                background:var(--url1)
+                center/contain no-repeat;
+                background-size: 100% 100%;
+                color:black;
+                text-align: center;
+                padding:70px ;
+
+            }
+            
+            .hero h1{font-size: 48px;}
+            
+            .hero button{
+                padding: 10px;
+                background: #f39c12;
+                border:none;
+                color:white;
+                border-radius: 6px; /*Rounded Corners*/
+                cursor:pointer; /*Shows pointer on hover*/
+                transition: background 0.3s; /*Smooth Hover Animation*/
+            }
+            .hero button:hover{background: #e67e22;}
+            .facilities{
+                display:grid;/*CSS Grid for equal columns*/
+                grid-template-columns: repeat(3, 1fr);/*3 equal colums*/
+                gap:15px;/*Space between grid items*/
+                margin: 20px 0;
+                
+            }
+            .card{
+                background: rgb(199, 221, 103);
+                padding: 15px;
+                border-radius: 10px;
+                text-align: center;
+                transition: transform 0.3s;
+            }
+            .card:hover{transform:scale(1.05)}/*Card zooms on hover*/
+            .lists{
+                display:flex;
+                justify-content:space-evenly;
+                margin: 30px 0 0;
+            }
+    
+            table{
+                width:100%; /*table width*/
+                border-collapse:collapse; /*Merges table borders*/
+                margin-top :20px;
+            }
+            th,td{padding: 10px;
+                text-align:center;
+            }
+            th{background: #2c3e50; /*Header Styling*/
+               color: white;
+            }
+
+            /*========FORM=========*/
+
+            form{background: white;
+                padding:20px;
+                margin-top: 20px;
+                border-radius: 10px;
+            }
+            form label{
+                display:block;
+                margin: 10px 0 5x;
+            }
+            form input,form select, form textarea{
+                width:100%;
+                padding:10px;
+                margin-bottom: 10px;
+                border-radius: 5px;
+                border:1px solid;
+                resize:none; 
+            }
+            form input [type="radio"],form input[type="checkbox"]{
+                margin-right:5px; /*For Radio/Checkbox button*/
+
+            }
+            form button{
+                background: #27ae60;
+                color:white;
+                padding:10px;
+                border:none;
+                border-radius: 5px;
+                cursor:pointer;
+                width: 100%;
+                transition: background 0.3s;
+            }
+            form button:hover{background: #1e8449;}
+
+            aside{
+                background: #a7e5f4;
+                padding: 15px;
+                margin-top: 30px;
+                border-left: 4px solid #3498db;/*border-left is for changes of left border*/
+
+            }
+
+
+              
+
+
+        </style>
+
+    </head>
+    <body>
+        
+    <header>
+    <h1>My School Management System</h1>
+    <p >Learn today,Lead Tommorow</p>
+    </header>
+
+    <nav>
+       <a href="#">Home</a>
+       <a href="#">Students</a>
+       <a href="#">Teachers</a>
+       <a href="#">Results</a>
+       <a href="#">Library</a>    
+    </nav>
+
+    <section class="hero"> <!--Section is used to Group Contents -->
+        <h1>Welcome Students</h1>
+        <p>Explore acddemics, sports, and activities</p>
+        <button>Get Started</button><!--It is used to create buttons-->
+    </section>
+    
+    <!--DIV:Generic Container for grouping elements-->
+   <div class="facilities">
+      <div class="card">
+      <h3>Library</h3>
+      <img src="sampleimg.jpg" alt="My Local Image" width="100">
+      <p>Thousands Of Ebooks</p>
+      </div>
+      <div class="card">
+      <h3>Sports</h3>
+      <p>Indoor and outdoor Facilities</p>
+      </div>
+      <div class="card">
+      <h3>Computer Lab</h3>
+      <p>Modern IT Labs for coding and AIML</p>
+      </div>
+   </div>
+
+   <div class="lists">
+    <div>
+        <h3>Subjects Offered</h3>
+        <ul>
+            <li>Maths</li>
+            <li>Science</li>
+            <li>English</li>
+        </ul>
+    </div>
+    <div>
+        <h3>Top 3 rules</h3>
+        <ol>
+            <li>Be on time</li>
+            <li>Respect Teachers and classmates</li>
+            <li>Work hard and stay honest</li>
+        </ol>
+    </div>
+    </div>
+
+
+    <!--Table :Used to structure data-->
+    <h2>Students Records</h2>
+    <table border="1">
+         <thead>
+            <tr>
+                <th>Roll number</th>
+                <th>Name</th>
+                <th>performance</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+                <td>1</td>
+                <td>Prashant</td>
+                <td>80</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Punit</td>
+                <td>85</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Pravin</td>
+                <td>88</td>
+            </tr>
+         </tbody>
+
+    </table>
+   
+            <!--Form:Used for user inputs-->
+
+    <h2>Admission Form</h2>
+    <form>
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter Your Name" >
+        <label>Email:</label>
+        <input type="email" placeholder="Enter Your Email" >
+        <label>Password:</label>
+        <input type="password" placeholder="Enter Your Password" >
+        <label>Gender:</label>
+        <div><input type="radio" name="gender" >Male</div>
+        <input type="radio" name="gender">Female
+
+        <label>Hobbies:</label>
+        <input type="checkbox">Sports
+        <input type="checkbox">Reading
+        <input type="checkbox">Music
+
+        <label>upload Photo:</label>
+        <input type="file">
+
+        <label>DOB</label>
+        <input type="date">
+        
+        <label>Class:</label>
+        <select>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+
+        <label>Range(Interest in studies 1-10)</label>
+        <input type="range" min="=1" max="10">
+
+
+        <label>Message</label>
+        <textarea rows="3"></textarea>
+
+        <button type="submit">Submit</button>
+        </form>
+
+        <!--ASIDE: For side content, notices, or advertisements-->
+        <aside>
+        <h3>Notice Board</h3>
+        <p>Annual Day will be held on 31st December</p>
+        </aside>
+
+        
+         
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </form>
+
+
+
+    </body>
+    </html>
